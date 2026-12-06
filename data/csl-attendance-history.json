@@ -6,7 +6,7 @@
   "source": "Transfermarkt",
   "sourceUrl": "https://www.transfermarkt.co.uk/chinese-super-league/besucherzahlenentwicklung/wettbewerb/CSL",
   "isOfficial": false,
-  "fetchedAt": "2026-11-23T23:30:56.892Z",
+  "fetchedAt": "2026-12-06T06:19:17.100Z",
   "status": "ok",
   "seasons": [
     {
@@ -192,11 +192,11 @@
     {
       "season": "05/06",
       "seasonEndYear": 2006,
-      "matches": 185,
-      "totalAttendance": 2026200,
-      "averageAttendance": 11012,
+      "matches": 210,
+      "totalAttendance": 2285300,
+      "averageAttendance": 10934,
       "highestAverageTeam": "Shandong Luneng Taishan",
-      "highestAverageAttendance": 31958
+      "highestAverageAttendance": 30679
     },
     {
       "season": "00/01",
